@@ -264,8 +264,8 @@ importers:
         specifier: 4.0.3
         version: 4.0.3
       jotai:
-        specifier: 3.0.2
-        version: 3.0.2(@types/react@19.3.3)(react@19.3.1)
+        specifier: 3.1.0
+        version: 3.1.0(@types/react@19.3.3)(react@19.3.1)
       js-cookie:
         specifier: 3.0.8
         version: 3.0.8
@@ -2492,8 +2492,8 @@ packages:
   jose@4.15.9:
     resolution: {integrity: sha512-1vUQX+IdDMVPj4k8kOxgUqlcK518yluMuGZwqlr44FS1ppZB/5GWh4rZG89erpOBOJjU/OBsnCVFfapsRz6nEA==}
 
-  jotai@3.0.2:
-    resolution: {integrity: sha512-1h+H6BQN+D048zv8hRGVeNxghxRLFZCB+l2WhFe7RhRiF0JlC8516G2BtRUXhPvMQTGB9OHst2N/BW9aNpp5aA==}
+  jotai@3.1.0:
+    resolution: {integrity: sha512-WF8XycAynX1HqDuJuyG8RVqN/oXhXB6ZAbBXkvFt32zlpdlUMZT7I2jRbDqCOP42QCYmuBUiCfpWGl39o1sTfg==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@types/react': '>=18.0.0'
@@ -5799,7 +5799,7 @@ snapshots:
 
   jose@4.15.9: {}
 
-  jotai@3.0.2(@types/react@19.3.3)(react@19.3.1):
+  jotai@3.1.0(@types/react@19.3.3)(react@19.3.1):
     optionalDependencies:
       '@types/react': 19.3.3
       react: 19.3.1
