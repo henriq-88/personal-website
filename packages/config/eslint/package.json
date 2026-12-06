@@ -11,7 +11,7 @@
   "dependencies": {
     "eslint-config-next": "16.5.0",
     "eslint-config-prettier": "10.1.9",
-    "eslint-plugin-turbo": "2.11.13",
+    "eslint-plugin-turbo": "2.11.14",
     "typescript-eslint": "8.74.0"
   },
   "devDependencies": {
